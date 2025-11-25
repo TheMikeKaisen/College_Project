@@ -8,6 +8,8 @@ const userService = new UserService();
 
 const create = async (req, res) => {
     try {
+        console.log(req.body.email)
+        console.log(req.body.password)
         const response = await userService.create({
             email: req.body.email,
             password: req.body.password

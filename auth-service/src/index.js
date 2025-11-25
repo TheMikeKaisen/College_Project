@@ -5,6 +5,7 @@ const apiRoutes = require('./routes');
 
 const UserService = require('./services/user-service');
 const {User, Role} = require('./models');
+const db = require('./models');
 
 
 
@@ -17,4 +18,5 @@ app.use('/api', apiRoutes);
 
 app.listen(ServerConfig.PORT, () => {
     console.log(`Successfully started the server on PORT : ${ServerConfig.PORT}`);
+    // db.sequelize.sync({alter: true})
 });

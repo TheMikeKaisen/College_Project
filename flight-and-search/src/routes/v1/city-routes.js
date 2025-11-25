@@ -9,7 +9,6 @@ const router = express.Router();
 router.post('/', 
         CityMiddleware.validateCreateRequest,
         CityController.createCity);
-
 router.get('/', CityController.getCities);
 router.get('/:id', CityController.getCity);
 router.delete('/:id', CityController.destroyCity);
